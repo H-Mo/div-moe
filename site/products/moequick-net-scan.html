@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>萌快网维 | div.moe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="/assets/fonts/material.css?v=20260817" rel="stylesheet"/>
+<link href="/assets/fonts/inter.css?v=20260817" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" referrerpolicy="no-referrer" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#CDA581",
+              "background-light": "#f8f7f6",
+              "background-dark": "#1d1915",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "serif": ["Playfair Display", "serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            @apply font-display;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#161413] dark:text-[#f8f7f6] transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/10 px-6 md:px-40 py-4 bg-white/50 dark:bg-background-dark/50 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<a href="/" class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#161413] dark:text-[#f8f7f6] text-xl font-bold leading-tight tracking-tight">div.moe</h2>
+</a>
+</div>
+<div class="flex gap-3">
+<a href="mailto:app@div.moe" class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300" aria-label="发送邮件">
+<span class="material-symbols-outlined !text-[20px]">alternate_email</span>
+</a>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300" aria-label="分享页面">
+<span class="material-symbols-outlined !text-[20px]">share</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center px-6 py-12 md:py-20">
+<div class="max-w-[600px] w-full flex flex-col items-center gap-8">
+<div class="flex flex-col items-center gap-5 text-center">
+<div class="rounded-full bg-primary/10 p-6 text-primary shadow-xl border-2 border-primary/30 ring-4 ring-primary/5">
+<span class="material-symbols-outlined !text-[48px]">lan</span>
+</div>
+<h1 class="text-[#161413] dark:text-[#f8f7f6] text-3xl md:text-4xl font-bold tracking-tight">萌快网维</h1>
+<p class="text-primary font-medium tracking-wide uppercase text-xs">MoeQuick NetScan</p>
+<div class="flex flex-wrap items-center justify-center gap-3 text-sm text-[#80756b] dark:text-[#a0958b]">
+<span class="flex items-center gap-1 text-emerald-600 dark:text-emerald-400"><span class="material-symbols-outlined !text-[16px]">windows</span>Windows</span>
+<span>·</span>
+<span>C#</span>
+<span>·</span>
+<span>.NET Framework 4.0</span>
+</div>
+</div>
+<div class="w-full text-center">
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">面向 Windows 的局域网设备探测与运维辅助工具。无需安装即可扫描在线设备、查看开放端口、辅助识别设备类别，并导出诊断报告。</p>
+</div>
+<div class="w-full space-y-3">
+<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-net-scan" target="_blank" rel="noopener">
+<span class="flex items-center gap-3">
+<i class="fa-brands fa-github text-2xl"></i>
+                            查看源码
+                        </span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="group flex items-center justify-between w-full px-8 py-4 bg-white dark:bg-[#2a2520] border-2 border-primary/20 hover:border-primary text-[#161413] dark:text-[#f8f7f6] rounded-full font-bold transition-all duration-300" href="https://github.com/H-Mo/moequick-net-scan/releases" target="_blank" rel="noopener">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined">download</span>
+                            下载 Windows 版本
+                        </span>
+<span class="material-symbols-outlined opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all">arrow_forward</span>
+</a>
+</div>
+</div>
+
+<div class="max-w-[700px] w-full mt-20 space-y-16">
+<div class="grid gap-4 md:grid-cols-2">
+<div class="bg-white dark:bg-[#2a2520] border-2 border-primary/20 rounded-3xl p-7 space-y-3">
+<span class="material-symbols-outlined text-primary !text-[32px]">radar</span>
+<h2 class="text-xl font-bold">扫描局域网设备</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">支持 ARP 和 ICMP Ping 两种探测方式，可选择网卡、CIDR 网段或精确的起止 IP，并在扫描过程中暂停、继续或终止。</p>
+</div>
+<div class="bg-white dark:bg-[#2a2520] border-2 border-primary/20 rounded-3xl p-7 space-y-3">
+<span class="material-symbols-outlined text-primary !text-[32px]">manage_search</span>
+<h2 class="text-xl font-bold">辅助识别设备</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">查看 IP、MAC、厂商前缀、开放端口和设备类别。端口识别只是线索，结果保留可信度与依据，方便人工核实。</p>
+</div>
+</div>
+
+<div class="flex flex-col gap-5 text-center md:text-left">
+<h2 class="text-2xl md:text-3xl font-bold">从发现到诊断，一处完成</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">选中设备后可以复制网络信息、打开 Web 管理页面、尝试远程桌面或进行深度测速。诊断报告优先保存到桌面，方便现场排查和留档。</p>
+<div class="grid gap-3 sm:grid-cols-2 text-left">
+<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">description</span><span>导出诊断报告</span></div>
+<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">speed</span><span>深度测速与连通性检查</span></div>
+<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">settings_ethernet</span><span>单端口连接测试</span></div>
+<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">dns</span><span>网关与公共 DNS 自检</span></div>
+</div>
+</div>
+
+<div class="bg-primary/10 border border-primary/20 rounded-3xl p-7 space-y-3">
+<div class="flex items-center gap-3 text-primary"><span class="material-symbols-outlined">shield</span><h2 class="text-xl font-bold text-[#161413] dark:text-[#f8f7f6]">本机执行，边界清晰</h2></div>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">扫描在本机执行，不主动上传设备清单、IP/MAC 信息或诊断报告。程序不是端口漏洞扫描器，不会尝试登录设备、猜测密码、修改网络设备配置或上传扫描数据。</p>
+<p class="text-sm text-[#80756b] dark:text-[#a0958b] leading-relaxed">请仅扫描你拥有或获授权管理的网络，并遵守所在单位的网络安全规定。</p>
+</div>
+
+<div class="flex flex-col items-center gap-6 pt-4">
+<h2 class="text-2xl md:text-3xl font-bold text-center">开始使用萌快网维</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] text-center">免安装 · Windows 7 SP1 及更新版本 · 源码公开</p>
+<div class="w-full space-y-3">
+<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-net-scan/releases" target="_blank" rel="noopener">
+<span class="flex items-center gap-3"><span class="material-symbols-outlined">download</span>下载最新版本</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+
+<div class="max-w-[600px] w-full mt-16 flex justify-center">
+<a class="group flex items-center justify-center w-full px-8 py-4 bg-white dark:bg-[#2a2520] border-2 border-primary/20 hover:border-primary text-[#161413] dark:text-[#f8f7f6] rounded-full font-bold transition-all duration-300" href="/">
+<span class="material-symbols-outlined">arrow_back</span>
+                            <span class="ml-2">返回主页</span>
+</a>
+</div>
+</main>
+<footer class="w-full py-10 flex flex-col items-center justify-center gap-4 text-[#80756b] dark:text-[#a0958b]">
+<div class="flex items-center gap-2 opacity-50">
+<span class="h-[1px] w-8 bg-current"></span>
+<p class="text-sm font-medium tracking-widest uppercase">div.moe</p>
+<span class="h-[1px] w-8 bg-current"></span>
+</div>
+<p class="text-xs">© 2026 • All rights reserved.</p>
+</footer>
+</div>
+</div>
+</body></html>
