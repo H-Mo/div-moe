@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>萌快网络助手 | div.moe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="/assets/fonts/material.css?v=20260817" rel="stylesheet"/>
+<link href="/assets/fonts/inter.css?v=20260817" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" referrerpolicy="no-referrer" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#CDA581",
+              "background-light": "#f8f7f6",
+              "background-dark": "#1d1915",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "serif": ["Playfair Display", "serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            @apply font-display;
+        }
+        .serif-quote {
+            @apply font-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#161413] dark:text-[#f8f7f6] transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/10 px-6 md:px-40 py-4 bg-white/50 dark:bg-background-dark/50 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<a href="/" class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#161413] dark:text-[#f8f7f6] text-xl font-bold leading-tight tracking-tight">div.moe</h2>
+</a>
+</div>
+<div class="flex gap-3">
+<a href="mailto:app@div.moe" class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined !text-[20px]">alternate_email</span>
+</a>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined !text-[20px]">share</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center px-6 py-12 md:py-20">
+<!-- 第一屏：图标 + 简介 + 按钮 -->
+<div class="max-w-[600px] w-full flex flex-col items-center gap-8">
+<div class="flex flex-col items-center gap-5">
+<div class="rounded-full bg-primary/10 p-6 text-primary shadow-xl border-2 border-primary/30 ring-4 ring-primary/5">
+<span class="material-symbols-outlined !text-[48px]">hub</span>
+</div>
+<h1 class="text-[#161413] dark:text-[#f8f7f6] text-3xl md:text-4xl font-bold tracking-tight">萌快网络助手</h1>
+<p class="text-primary font-medium tracking-wide uppercase text-xs">MoeQuick Gate</p>
+<div class="flex items-center gap-4 text-sm text-[#80756b] dark:text-[#a0958b]">
+<span class="flex items-center gap-1 text-emerald-600 dark:text-emerald-400"><span class="material-symbols-outlined !text-[16px]">check_circle</span>已开源</span>
+<span>·</span>
+<span>MIT License</span>
+<span>·</span>
+<span>v0.2.1</span>
+</div>
+</div>
+<div class="w-full text-center">
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">面向 Ubuntu Linux 开发者的网络代理助手。维护一组 HTTP Proxy 后，可按工具独立开启或关闭代理，简化网络环境配置。</p>
+</div>
+<div class="w-full space-y-3">
+<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-gate" target="_blank">
+<span class="flex items-center gap-3">
+<i class="fa-brands fa-github text-2xl"></i>
+                            查看源码
+                        </span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<div class="group flex items-center justify-center w-full px-8 py-3 bg-white dark:bg-[#2a2520] border-2 border-primary/20 text-[#80756b] dark:text-[#a0958b] rounded-full text-sm">
+支持 Ubuntu amd64 · deb 包安装
+</div>
+</div>
+</div>
+
+<!-- 广告式滚动内容区 -->
+<div class="max-w-[700px] w-full mt-20 space-y-24">
+
+<!-- 第一段：主界面 -->
+<div class="flex flex-col md:flex-row md:items-center gap-8">
+<div class="w-full md:w-1/2 rounded-3xl overflow-hidden border-2 border-primary/20 shadow-xl">
+<img src="/assets/moequick-gate/main.jpg" alt="萌快网络助手主界面" class="w-full h-auto"/>
+</div>
+<div class="w-full md:w-1/2 text-center md:text-left space-y-3">
+<h2 class="text-2xl md:text-3xl font-bold text-[#161413] dark:text-[#f8f7f6]">代理管理，一目了然</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">上半部分管理 HTTP Proxy 配置——新增、编辑、切换当前代理；下半部分独立控制开发工具代理。简洁卡片布局，状态清晰可见。</p>
+</div>
+</div>
+
+<!-- 第二段：独立控制 -->
+<div class="flex flex-col md:flex-row md:items-center gap-8">
+<div class="w-full md:w-1/2 md:order-2 rounded-3xl overflow-hidden border-2 border-primary/20 shadow-xl">
+<div class="bg-white dark:bg-[#2a2520] p-8 space-y-4">
+<div class="flex items-center justify-between border-b border-primary/10 pb-3">
+<span class="text-[#161413] dark:text-[#f8f7f6] font-bold">APT</span>
+<span class="text-sm text-emerald-600">开启代理</span>
+</div>
+<div class="flex items-center justify-between border-b border-primary/10 pb-3">
+<span class="text-[#161413] dark:text-[#f8f7f6] font-bold">Snap</span>
+<span class="text-sm text-red-500">不可用</span>
+</div>
+<div class="flex items-center justify-between border-b border-primary/10 pb-3">
+<span class="text-[#161413] dark:text-[#f8f7f6] font-bold">Git</span>
+<span class="text-sm text-emerald-600">开启代理</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-[#161413] dark:text-[#f8f7f6] font-bold">NPM</span>
+<span class="text-sm text-emerald-600">开启代理</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 md:order-1 text-center md:text-left space-y-3">
+<h2 class="text-2xl md:text-3xl font-bold text-[#161413] dark:text-[#f8f7f6]">按工具独立控制</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">APT、Snap、Git、NPM、Pip、Curl、Wget——每个工具独立开关代理。工具不可用时明确提示原因（如 Snap 检测失败），方便排查。</p>
+</div>
+</div>
+
+<!-- 第三段：自动配置 -->
+<div class="flex flex-col md:flex-row md:items-center gap-8">
+<div class="w-full md:w-1/2 rounded-3xl overflow-hidden border-2 border-primary/20 shadow-xl">
+<div class="bg-white dark:bg-[#2a2520] p-8 space-y-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">sync</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">切换代理自动更新配置</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">visibility</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">实时检测实际配置</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">restore</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">失败时尽力恢复原有配置</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">lock</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">不修改终端父进程环境变量</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 text-center md:text-left space-y-3">
+<h2 class="text-2xl md:text-3xl font-bold text-[#161413] dark:text-[#f8f7f6]">安全自动配置</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">切换或编辑代理时自动更新已启用工具；实时检测真实配置，操作失败尽力回滚。不会修改终端父进程环境变量，也不执行包更新或网络请求。</p>
+</div>
+</div>
+
+<!-- 第四段：本地数据 -->
+<div class="flex flex-col md:flex-row md:items-center gap-8">
+<div class="w-full md:w-1/2 md:order-2 rounded-3xl overflow-hidden border-2 border-primary/20 shadow-xl">
+<div class="bg-white dark:bg-[#2a2520] p-8 space-y-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">database</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">SQLite 保存代理配置</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">description</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">文本日志记录操作</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">shield</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">日志不含命令与环境变量</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">delete</span>
+<span class="text-[#161413] dark:text-[#f8f7f6]">卸载保留用户数据</span>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 md:order-1 text-center md:text-left space-y-3">
+<h2 class="text-2xl md:text-3xl font-bold text-[#161413] dark:text-[#f8f7f6]">本地优先，尊重数据</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">SQLite 保存代理配置，文本日志记录操作变更。日志仅记录组件变更与回滚，不含完整命令、环境变量或周期检测——卸载也不删除你的数据。</p>
+</div>
+</div>
+
+<!-- 结尾：再次引导 -->
+<div class="flex flex-col items-center gap-6 pt-4">
+<h2 class="text-2xl md:text-3xl font-bold text-[#161413] dark:text-[#f8f7f6] text-center">立即查看源码</h2>
+<p class="text-[#80756b] dark:text-[#a0958b] text-center">开源 · MIT License · Ubuntu amd64</p>
+<div class="w-full space-y-3">
+<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-gate" target="_blank">
+<span class="flex items-center gap-3">
+<i class="fa-brands fa-github text-2xl"></i>
+                            GitHub 仓库
+                        </span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+
+</div>
+
+<div class="max-w-[600px] w-full mt-16 flex justify-center">
+<a class="group flex items-center justify-center w-full px-8 py-4 bg-white dark:bg-[#2a2520] border-2 border-primary/20 hover:border-primary text-[#161413] dark:text-[#f8f7f6] rounded-full font-bold transition-all duration-300" href="/">
+<span class="material-symbols-outlined">arrow_back</span>
+                            <span class="ml-2">返回主页</span>
+</a>
+</div>
+</main>
+<footer class="w-full py-10 flex flex-col items-center justify-center gap-4 text-[#80756b] dark:text-[#a0958b]">
+<div class="flex items-center gap-2 opacity-50">
+<span class="h-[1px] w-8 bg-current"></span>
+<p class="text-sm font-medium tracking-widest uppercase">div.moe</p>
+<span class="h-[1px] w-8 bg-current"></span>
+</div>
+<p class="text-xs">© 2026 • All rights reserved.</p>
+</footer>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,22 @@
+# Local backup archives and extracted deployment backups
+back/
+*.tar
+*.tar.gz
+*.zip
+
+# TLS credentials and private keys
+*.pem
+*.key
+ssl/
+
+# Runtime logs
+*.log
+log/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/

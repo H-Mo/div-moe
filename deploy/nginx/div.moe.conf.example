@@ -1,0 +1,32 @@
+server {
+    listen 80;
+    listen 443 ssl;
+    server_name div.moe;
+
+    root /var/www/div.moe;
+    index index.html;
+    error_page 404 /404.html;
+
+    access_log /var/log/nginx/div.moe.access.log;
+    error_log /var/log/nginx/div.moe.error.log;
+
+    location ~ ^/(\.user.ini|\.htaccess|\.git|\.env|\.svn|\.project|LICENSE|README\.md) {
+        return 404;
+    }
+
+    location ^~ /.well-known/acme-challenge {
+        allow all;
+        root /usr/share/nginx/html;
+    }
+
+    if ($scheme = http) {
+        return 301 https://$host$request_uri;
+    }
+
+    ssl_certificate /etc/letsencrypt/live/div.moe/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/div.moe/privkey.pem;
+    ssl_protocols TLSv1.3 TLSv1.2;
+    http2 on;
+
+    add_header Strict-Transport-Security "max-age=31536000" always;
+}

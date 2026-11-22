@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>div.moe 个人主页 | div.moe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="/assets/fonts/material.css?v=20260817" rel="stylesheet"/>
+<link href="/assets/fonts/inter.css?v=20260817" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" referrerpolicy="no-referrer" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#CDA581",
+              "background-light": "#f8f7f6",
+              "background-dark": "#1d1915",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"],
+              "serif": ["Playfair Display", "serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            @apply font-display;
+        }
+        .serif-quote {
+            @apply font-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#161413] dark:text-[#f8f7f6] transition-colors duration-300">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/10 px-6 md:px-40 py-4 bg-white/50 dark:bg-background-dark/50 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<a href="/" class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#161413] dark:text-[#f8f7f6] text-xl font-bold leading-tight tracking-tight">div.moe</h2>
+</a>
+</div>
+<div class="flex gap-3">
+<a href="mailto:app@div.moe" class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined !text-[20px]">alternate_email</span>
+</a>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined !text-[20px]">share</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center px-6 py-12 md:py-20">
+<div class="max-w-[600px] w-full flex flex-col items-center gap-8">
+<div class="flex flex-col items-center gap-4">
+<div class="rounded-full bg-primary/10 p-6 text-primary">
+<span class="material-symbols-outlined !text-[48px]">home</span>
+</div>
+<h1 class="text-[#161413] dark:text-[#f8f7f6] text-3xl md:text-4xl font-bold tracking-tight text-center">div.moe 个人主页</h1>
+<p class="text-primary font-medium tracking-wide uppercase text-xs">Personal Website</p>
+</div>
+<div class="w-full bg-white dark:bg-[#2a2520] border-2 border-primary/20 rounded-3xl p-8 space-y-4">
+<h3 class="text-lg font-bold text-[#161413] dark:text-[#f8f7f6]">产品介绍</h3>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">涂山墨墨的个人主页，用于展示个人产品与作品集。使用 Google Stitch 设计，静态 HTML 部署。</p>
+<div class="pt-4 space-y-2 text-sm text-[#80756b] dark:text-[#a0958b]">
+<div class="flex justify-between border-b border-primary/10 pb-2"><span>平台</span><span class="text-[#161413] dark:text-[#f8f7f6]">Web / div.moe</span></div>
+<div class="flex justify-between border-b border-primary/10 pb-2"><span>技术栈</span><span class="text-[#161413] dark:text-[#f8f7f6]">Google Stitch + Tailwind CSS</span></div>
+<div class="flex justify-between"><span>状态</span><span class="text-[#161413] dark:text-[#f8f7f6]">在线</span></div>
+</div>
+</div>
+<a class="group flex items-center justify-center w-full px-8 py-4 bg-white dark:bg-[#2a2520] border-2 border-primary/20 hover:border-primary text-[#161413] dark:text-[#f8f7f6] rounded-full font-bold transition-all duration-300" href="/">
+<span class="material-symbols-outlined">arrow_back</span>
+                            <span class="ml-2">返回主页</span>
+</a>
+</div>
+</main>
+<footer class="w-full py-10 flex flex-col items-center justify-center gap-4 text-[#80756b] dark:text-[#a0958b]">
+<div class="flex items-center gap-2 opacity-50">
+<span class="h-[1px] w-8 bg-current"></span>
+<p class="text-sm font-medium tracking-widest uppercase">div.moe</p>
+<span class="h-[1px] w-8 bg-current"></span>
+</div>
+<p class="text-xs">© 2026 • All rights reserved.</p>
+</footer>
+</div>
+</div>
+
+</body></html>
