@@ -1,5 +1,12 @@
 {
   "version": "1.1.0",
   "downloadUrl": "https://github.com/H-Mo/moequick-net-scan/releases/download/v1.1.0/MQNetScan-v1.1.0.zip",
-  "releaseDate": "2026-11-22"
+  "releaseDate": "2026-11-22",
+  "releaseNotes": [
+    "新增 ARP / ICMP Ping 两种可选探测方式，并记住上次选择；Ping 模式支持配置超时与尝试次数。",
+    "优化扫描页布局，进度条与报告操作按钮分行显示，避免控件遮挡。",
+    "结果列表和报告增加设备识别可信度与识别依据，减少把端口线索误当成设备身份的情况。",
+    "扩展设备类别框架，并为 SSDP/mDNS 协议发现预留接口；当前版本尚未主动识别 iPhone、电视和空调。",
+    "修正通用局域网产品文案，更新操作说明和扫描限制。"
+  ]
 }
