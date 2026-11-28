@@ -79,18 +79,25 @@
 </div>
 </div>
 <div class="w-full text-center">
-<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">面向 Ubuntu Linux 开发者的网络代理助手。维护一组 HTTP Proxy 后，可按工具独立开启或关闭代理，简化网络环境配置。</p>
+<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">面向 Ubuntu Linux 开发者的网络代理助手。维护一组 HTTP Proxy 后，可按工具独立开启或关闭代理，简化网络环境配置。正式版支持 Ubuntu amd64。</p>
 </div>
 <div class="w-full space-y-3">
-<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-gate" target="_blank">
+<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-gate/releases/download/v0.2.1/moequick-gate_0.2.1_amd64.deb" target="_blank" rel="noopener">
+<span class="flex items-center gap-3">
+<span class="material-symbols-outlined">download</span>
+                            下载 Ubuntu 安装包
+                        </span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="group flex items-center justify-between w-full px-8 py-4 bg-white dark:bg-[#2a2520] border-2 border-primary/20 hover:border-primary text-[#161413] dark:text-[#f8f7f6] rounded-full font-bold transition-all duration-300" href="https://github.com/H-Mo/moequick-gate" target="_blank" rel="noopener">
 <span class="flex items-center gap-3">
 <i class="fa-brands fa-github text-2xl"></i>
                             查看源码
                         </span>
-<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+<span class="material-symbols-outlined opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all">arrow_forward</span>
 </a>
 <div class="group flex items-center justify-center w-full px-8 py-3 bg-white dark:bg-[#2a2520] border-2 border-primary/20 text-[#80756b] dark:text-[#a0958b] rounded-full text-sm">
-支持 Ubuntu amd64 · deb 包安装
+正式版支持 Ubuntu amd64 · deb 包安装
 </div>
 </div>
 </div>
@@ -192,6 +199,26 @@
 <p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">SQLite 保存代理配置，文本日志记录操作变更。日志仅记录组件变更与回滚，不含完整命令、环境变量或周期检测——卸载也不删除你的数据。</p>
 </div>
 </div>
+
+<section class="space-y-5" aria-labelledby="recent-changes-title">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div>
+<p class="text-xs font-semibold uppercase text-primary">Changelog</p>
+<h2 id="recent-changes-title" class="mt-1 text-2xl font-bold">最近更新</h2>
+</div>
+<a class="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline" href="/products/moequick-gate-changelog.html">查看全部<span class="material-symbols-outlined !text-[18px]">arrow_forward</span></a>
+</div>
+<article class="bg-white dark:bg-[#2a2520] border border-primary/20 rounded-2xl p-6">
+<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+<h3 class="text-lg font-bold">v0.2.1</h3>
+<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-08-24">2026-08-24</time>
+</div>
+<ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#80756b] dark:text-[#a0958b]">
+<li>完成 v0.2.1 界面与发布优化。</li>
+<li>提供 Ubuntu amd64 的 deb 安装包。</li>
+</ul>
+</article>
+</section>
 
 <!-- 结尾：再次引导 -->
 <div class="flex flex-col items-center gap-6 pt-4">

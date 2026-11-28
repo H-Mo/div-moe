@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="萌快网络助手 MoeQuick Gate 的正式版本更新日记。" name="description"/>
+<title>更新日记 | 萌快网络助手 | div.moe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="/assets/fonts/material.css?v=20260817" rel="stylesheet"/>
+<link href="/assets/fonts/inter.css?v=20260817" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#CDA581",
+              "background-light": "#f8f7f6",
+              "background-dark": "#1d1915",
+            },
+            fontFamily: { "display": ["Inter", "sans-serif"] },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { @apply font-display; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#161413] dark:text-[#f8f7f6] transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between border-b border-primary/10 px-6 py-4 md:px-40 bg-white/50 dark:bg-background-dark/50 backdrop-blur-md sticky top-0 z-50">
+<a href="/" class="flex items-center gap-3">
+<div class="size-8 text-primary"><svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"/></svg></div>
+<span class="text-xl font-bold">div.moe</span>
+</a>
+<a href="/products/moequick-gate.html" class="flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
+<span class="material-symbols-outlined">arrow_back</span>萌快网络助手
+</a>
+</header>
+<main class="mx-auto w-full max-w-[760px] flex-1 px-6 py-12 md:py-20">
+<div class="mb-12 border-b border-primary/20 pb-8">
+<p class="text-xs font-semibold uppercase text-primary">MoeQuick Gate</p>
+<h1 class="mt-3 text-3xl font-bold md:text-4xl">更新日记</h1>
+<p class="mt-4 text-[#80756b] dark:text-[#a0958b] leading-relaxed">萌快网络助手的正式版本更新记录。开发中的版本不列入已发布日志。</p>
+</div>
+<div class="space-y-10">
+<article class="border-l-2 border-primary/40 pl-6 md:pl-8">
+<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+<h2 class="text-2xl font-bold">v0.2.1</h2>
+<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-08-24">2026-08-24</time>
+</div>
+<ul class="mt-5 list-disc space-y-3 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]">
+<li>完成 v0.2.1 界面与发布优化。</li>
+<li>发布 Ubuntu amd64 安装包，内含 Java、JavaFX 与 SQLite Runtime。</li>
+<li>提供 APT、Snap、Git、NPM、Pip、Curl 和 Wget 的独立代理控制。</li>
+<li>代理切换时更新已启用工具配置，实时检测实际配置，并在操作失败时尽力恢复。</li>
+</ul>
+</article>
+</div>
+<div class="mt-14 flex flex-col gap-3 sm:flex-row">
+<a class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 font-semibold text-white hover:brightness-95" href="https://github.com/H-Mo/moequick-gate" target="_blank" rel="noopener"><span class="material-symbols-outlined">code</span>项目源码</a>
+<a class="inline-flex items-center justify-center gap-2 rounded-full border border-primary/30 px-6 py-3 font-semibold hover:border-primary" href="/products/moequick-gate.html"><span class="material-symbols-outlined">arrow_back</span>返回项目介绍</a>
+</div>
+</main>
+<footer class="py-10 text-center text-xs text-[#80756b] dark:text-[#a0958b]">© 2026 • div.moe</footer>
+</div>
+</body></html>
