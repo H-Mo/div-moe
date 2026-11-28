@@ -50,6 +50,41 @@
 <div class="space-y-10">
 <article class="border-l-2 border-primary/40 pl-6 md:pl-8">
 <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+<h2 class="text-2xl font-bold">v1.4.0</h2>
+<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-28">2026-11-28</time>
+</div>
+<ul class="mt-5 list-disc space-y-3 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]">
+<li>新增“本机信息”页，提供系统、网络、硬件和运行环境四个子页。</li>
+<li>首次进入仅读取系统信息；其他子页按需后台加载，各自使用独立缓存和刷新。</li>
+<li>硬件页显示内存 DDR 代际、容量、频率、插槽位置及模块数量；固件未提供时显示未知，不猜测代际。</li>
+<li>本机信息数据项支持右键复制。</li>
+</ul>
+</article>
+<article class="border-l-2 border-primary/40 pl-6 md:pl-8">
+<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+<h2 class="text-2xl font-bold">v1.3.0</h2>
+<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-27">2026-11-27</time>
+</div>
+<ul class="mt-5 list-disc space-y-3 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]">
+<li>收紧局域网扫描目标区域并增高结果列表，减少无效留白。</li>
+<li>将设置页扫描参数整理为两排，并增加端口规则区域可用高度。</li>
+<li>连通性自测默认网址改为阿里云 <code class="rounded bg-primary/10 px-1.5 py-0.5">www.aliyun.com</code>；旧默认目标自动迁移，自定义目标保留。</li>
+</ul>
+</article>
+<article class="border-l-2 border-primary/40 pl-6 md:pl-8">
+<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+<h2 class="text-2xl font-bold">v1.2.0</h2>
+<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-25">2026-11-25</time>
+</div>
+<ul class="mt-5 list-disc space-y-3 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]">
+<li>程序启动后在后台静默检查更新；新版本只在“设置 &gt; 关于”区域提示，不弹窗打断操作。</li>
+<li>扫描结果和诊断报告新增设备名称，尽力通过反向 DNS 和 NetBIOS 获取；无名称记录或请求被阻止时显示“—”，不影响设备存活判断。</li>
+<li>增加手动“检测更新”和“前往下载”按钮，并显示发布日期与更新内容；请求失败按“当前没有可用更新”处理。</li>
+<li>“关于”区域增加官方网站和 GitHub 仓库按钮。</li>
+</ul>
+</article>
+<article class="border-l-2 border-primary/40 pl-6 md:pl-8">
+<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
 <h2 class="text-2xl font-bold">v1.1.0</h2>
 <time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-22">2026-11-22</time>
 </div>
