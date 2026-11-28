@@ -1,228 +1,53 @@
 <!DOCTYPE html>
 <html class="light" lang="zh-CN"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="萌快网维 MoeQuick NetScan：面向 Windows 的局域网设备探测与运维辅助工具。" name="description"/>
 <title>萌快网维 | div.moe</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="/assets/fonts/material.css?v=20260817" rel="stylesheet"/>
-<link href="/assets/fonts/inter.css?v=20260817" rel="stylesheet"/>
+<link href="/assets/fonts/material.css?v=20260817" rel="stylesheet"/><link href="/assets/fonts/inter.css?v=20260817" rel="stylesheet"/>
 <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" referrerpolicy="no-referrer" rel="stylesheet"/>
 <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "primary": "#CDA581",
-              "background-light": "#f8f7f6",
-              "background-dark": "#1d1915",
-            },
-            fontFamily: {
-              "display": ["Inter", "sans-serif"],
-              "serif": ["Playfair Display", "serif"]
-            },
-            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
-          },
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#CDA581",
+          "background-light": "#f8f7f6",
+          "background-dark": "#1d1915"
         },
+        fontFamily: { "display": ["Inter", "sans-serif"] },
+        borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }
       }
-    </script>
+    }
+  }
+</script>
 <style type="text/tailwindcss">
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        body {
-            @apply font-display;
-        }
-    </style>
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+body { @apply font-display; }
+</style>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-[#161413] dark:text-[#f8f7f6] transition-colors duration-300">
-<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
-<div class="layout-container flex h-full grow flex-col">
-<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/10 px-6 md:px-40 py-4 bg-white/50 dark:bg-background-dark/50 backdrop-blur-md sticky top-0 z-50">
-<div class="flex items-center gap-3">
-<a href="/" class="flex items-center gap-3">
-<div class="size-8 text-primary">
-<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill-rule="evenodd"></path>
-</svg>
-</div>
-<h2 class="text-[#161413] dark:text-[#f8f7f6] text-xl font-bold leading-tight tracking-tight">div.moe</h2>
-</a>
-</div>
-<div class="flex gap-3">
-<a href="mailto:app@div.moe" class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300" aria-label="发送邮件">
-<span class="material-symbols-outlined !text-[20px]">alternate_email</span>
-</a>
-<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all duration-300" aria-label="分享页面">
-<span class="material-symbols-outlined !text-[20px]">share</span>
-</button>
-</div>
+<body class="bg-background-light dark:bg-background-dark text-[#161413] dark:text-[#f8f7f6]">
+<div class="min-h-screen overflow-x-hidden">
+<header class="sticky top-0 z-50 flex items-center justify-between border-b border-primary/10 bg-white/70 px-6 py-4 backdrop-blur-md dark:bg-background-dark/70 md:px-40">
+<a href="/" class="flex items-center gap-3"><div class="size-8 text-primary"><svg fill="currentColor" viewBox="0 0 48 48"><path d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z"/></svg></div><span class="text-xl font-bold">div.moe</span></a>
+<div class="flex gap-3"><a href="mailto:app@div.moe" aria-label="发送邮件" class="flex size-10 items-center justify-center rounded-full bg-primary/10 text-primary hover:bg-primary hover:text-white"><span class="material-symbols-outlined !text-[20px]">alternate_email</span></a><button aria-label="分享页面" class="flex size-10 items-center justify-center rounded-full bg-primary/10 text-primary hover:bg-primary hover:text-white"><span class="material-symbols-outlined !text-[20px]">share</span></button></div>
 </header>
-<main class="flex-1 flex flex-col items-center px-6 py-12 md:py-20">
-<div class="max-w-[600px] w-full flex flex-col items-center gap-8">
-<div class="flex flex-col items-center gap-5 text-center">
-<div class="rounded-full bg-primary/10 p-6 text-primary shadow-xl border-2 border-primary/30 ring-4 ring-primary/5">
-<span class="material-symbols-outlined !text-[48px]">lan</span>
+<main>
+<section class="mx-auto grid max-w-[1120px] gap-10 px-6 py-14 md:grid-cols-[1fr_0.95fr] md:items-center md:px-10 md:py-24">
+<div class="space-y-7">
+<div class="flex flex-wrap items-center gap-3 text-sm text-[#80756b] dark:text-[#a0958b]"><span class="inline-flex items-center gap-2 rounded-full bg-emerald-500/10 px-3 py-1.5 text-emerald-700 dark:text-emerald-300"><span class="material-symbols-outlined !text-[17px]">check_circle</span>Windows 下载</span><span>Windows 7 SP1+</span><span>·</span><span>v1.4.0</span></div>
+<div class="space-y-4"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary">MoeQuick NetScan</p><h1 class="text-4xl font-bold tracking-tight md:text-6xl">萌快网维</h1><p class="max-w-xl text-xl leading-relaxed text-[#5f5750] dark:text-[#c2b8ae] md:text-2xl">先看清局域网，再开始处理问题。</p><p class="max-w-xl leading-relaxed text-[#80756b] dark:text-[#a0958b]">面向 Windows 的局域网设备探测与运维辅助工具。扫描在线设备、查看开放端口、辅助识别设备类别，并导出诊断报告。</p></div>
+<div class="flex flex-col gap-3 sm:flex-row"><a class="group inline-flex items-center justify-center gap-3 rounded-full bg-primary px-7 py-4 font-bold text-white shadow-lg shadow-primary/20 hover:-translate-y-0.5" href="https://github.com/H-Mo/moequick-net-scan/releases/download/v1.4.0/MQNetScan-v1.4.0.zip" target="_blank" rel="noopener"><span class="material-symbols-outlined">download</span>下载 Windows 版本<span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span></a><a class="inline-flex items-center justify-center gap-3 rounded-full border-2 border-primary/25 bg-white px-7 py-4 font-bold hover:border-primary dark:bg-[#2a2520]" href="https://github.com/H-Mo/moequick-net-scan" target="_blank" rel="noopener"><i class="fa-brands fa-github text-xl"></i>查看源码</a></div>
+<p class="text-sm text-[#80756b] dark:text-[#a0958b]">免安装 ZIP，解压后运行 `MQNetScan.exe`。支持 Windows 7 SP1 及更新版本。</p>
 </div>
-<h1 class="text-[#161413] dark:text-[#f8f7f6] text-3xl md:text-4xl font-bold tracking-tight">萌快网维</h1>
-<p class="text-primary font-medium tracking-wide uppercase text-xs">MoeQuick NetScan</p>
-<div class="flex flex-wrap items-center justify-center gap-3 text-sm text-[#80756b] dark:text-[#a0958b]">
-<span class="flex items-center gap-1 text-emerald-600 dark:text-emerald-400"><span class="material-symbols-outlined !text-[16px]">windows</span>Windows</span>
-<span>·</span>
-<span>C#</span>
-<span>·</span>
-<span>.NET Framework 4.0</span>
-</div>
-</div>
-<div class="w-full text-center">
-<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">面向 Windows 的局域网设备探测与运维辅助工具。无需安装即可扫描在线设备、查看开放端口、辅助识别设备类别，并导出诊断报告。</p>
-</div>
-<div class="w-full space-y-3">
-<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-net-scan" target="_blank" rel="noopener">
-<span class="flex items-center gap-3">
-<i class="fa-brands fa-github text-2xl"></i>
-                            查看源码
-                        </span>
-<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
-</a>
-<a class="group flex items-center justify-between w-full px-8 py-4 bg-white dark:bg-[#2a2520] border-2 border-primary/20 hover:border-primary text-[#161413] dark:text-[#f8f7f6] rounded-full font-bold transition-all duration-300" href="https://github.com/H-Mo/moequick-net-scan/releases" target="_blank" rel="noopener">
-<span class="flex items-center gap-3">
-<span class="material-symbols-outlined">download</span>
-                            下载 Windows 版本
-                        </span>
-<span class="material-symbols-outlined opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all">arrow_forward</span>
-</a>
-</div>
-</div>
-
-<div class="max-w-[700px] w-full mt-20 space-y-16">
-<div class="grid gap-4 md:grid-cols-2">
-<div class="bg-white dark:bg-[#2a2520] border-2 border-primary/20 rounded-3xl p-7 space-y-3">
-<span class="material-symbols-outlined text-primary !text-[32px]">radar</span>
-<h2 class="text-xl font-bold">扫描局域网设备</h2>
-<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">支持 ARP 和 ICMP Ping 两种探测方式，可选择网卡、CIDR 网段或精确的起止 IP，并在扫描过程中暂停、继续或终止。</p>
-</div>
-<div class="bg-white dark:bg-[#2a2520] border-2 border-primary/20 rounded-3xl p-7 space-y-3">
-<span class="material-symbols-outlined text-primary !text-[32px]">manage_search</span>
-<h2 class="text-xl font-bold">辅助识别设备</h2>
-<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">查看 IP、MAC、厂商前缀、开放端口和设备类别。端口识别只是线索，结果保留可信度与依据，方便人工核实。</p>
-</div>
-</div>
-
-<div class="flex flex-col gap-5 text-center md:text-left">
-<h2 class="text-2xl md:text-3xl font-bold">从发现到诊断，一处完成</h2>
-<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">选中设备后可以复制网络信息、打开 Web 管理页面、尝试远程桌面或进行深度测速。诊断报告优先保存到桌面，方便现场排查和留档。</p>
-<div class="grid gap-3 sm:grid-cols-2 text-left">
-<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">description</span><span>导出诊断报告</span></div>
-<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">speed</span><span>深度测速与连通性检查</span></div>
-<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">settings_ethernet</span><span>单端口连接测试</span></div>
-<div class="flex items-center gap-3 bg-white dark:bg-[#2a2520] border border-primary/15 rounded-2xl p-4"><span class="material-symbols-outlined text-primary">dns</span><span>网关与公共 DNS 自检</span></div>
-</div>
-</div>
-
-<div class="flex flex-col gap-5 text-center md:text-left">
-<h2 class="text-2xl md:text-3xl font-bold">本机信息，一处查看</h2>
-<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">新增系统、网络、硬件和运行环境四个信息页。首次打开先读取系统信息，其余内容按需后台加载，并分别缓存和刷新。硬件页展示内存 DDR 代际、容量、频率、插槽位置和模块数量；固件未提供代际信息时明确显示未知，不按频率猜测。各项信息均可右键复制。</p>
-</div>
-
-<section class="space-y-5" aria-labelledby="recent-changes-title">
-<div class="flex flex-wrap items-center justify-between gap-3">
-<div>
-<p class="text-xs font-semibold uppercase text-primary">Changelog</p>
-<h2 id="recent-changes-title" class="mt-1 text-2xl font-bold">最近更新</h2>
-</div>
-<a class="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline" href="/products/moequick-net-scan-changelog.html">查看全部<span class="material-symbols-outlined !text-[18px]">arrow_forward</span></a>
-</div>
-<article class="bg-white dark:bg-[#2a2520] border border-primary/20 rounded-2xl p-6">
-<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-<h3 class="text-lg font-bold">v1.4.0</h3>
-<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-28">2026-11-28</time>
-</div>
-<ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#80756b] dark:text-[#a0958b]">
-<li>新增本机信息页，包含系统、网络、硬件和运行环境四个子页。</li>
-<li>信息按需加载，各子页独立缓存与刷新；内存硬件信息不确定时显示未知。</li>
-<li>本机信息数据项支持右键复制。</li>
-</ul>
-</article>
-<article class="bg-white dark:bg-[#2a2520] border border-primary/20 rounded-2xl p-6">
-<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-<h3 class="text-lg font-bold">v1.3.0</h3>
-<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-27">2026-11-27</time>
-</div>
-<ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#80756b] dark:text-[#a0958b]">
-<li>调整局域网扫描和设置页布局，减少留白并增加端口规则区域空间。</li>
-<li>连通性自测默认网址改为阿里云 www.aliyun.com；旧默认值自动迁移，自定义目标保留。</li>
-</ul>
-</article>
-<article class="bg-white dark:bg-[#2a2520] border border-primary/20 rounded-2xl p-6">
-<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-<h3 class="text-lg font-bold">v1.2.0</h3>
-<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-25">2026-11-25</time>
-</div>
-<ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#80756b] dark:text-[#a0958b]">
-<li>新增后台静默更新检查，在“设置 &gt; 关于”提示，不弹窗打断操作。</li>
-<li>扫描结果与报告新增设备名称，尽力通过反向 DNS 和 NetBIOS 获取。</li>
-<li>增加手动检查更新、前往下载按钮，并展示发布日期与更新内容。</li>
-<li>关于区域增加官方网站和 GitHub 仓库入口。</li>
-</ul>
-</article>
-<article class="bg-white dark:bg-[#2a2520] border border-primary/20 rounded-2xl p-6">
-<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-<h3 class="text-lg font-bold">v1.1.0</h3>
-<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-22">2026-11-22</time>
-</div>
-<ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#80756b] dark:text-[#a0958b]">
-<li>新增 ARP / ICMP Ping 两种探测方式，并支持配置 Ping 超时与尝试次数。</li>
-<li>结果列表和报告增加设备识别可信度与识别依据。</li>
-<li>优化扫描布局、产品文案、操作说明和扫描限制。</li>
-</ul>
-</article>
-<article class="bg-white dark:bg-[#2a2520] border border-primary/20 rounded-2xl p-6">
-<div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-<h3 class="text-lg font-bold">v1.0.0</h3>
-<time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-21">2026-11-21</time>
-</div>
-<ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[#80756b] dark:text-[#a0958b]">
-<li>首个正式版本，提供 Windows 局域网 ARP 设备发现、端口探测和基础设备类别判断。</li>
-<li>提供扫描控制、诊断报告、网络连通性自检和便捷系统工具。</li>
-<li>支持配置文件，目标为 .NET Framework 4.0 / Windows 7 SP1 及更新版本。</li>
-</ul>
-</article>
+<div class="relative"><div class="absolute -inset-3 rounded-[2rem] bg-primary/10 blur-2xl"></div><div class="relative overflow-hidden rounded-3xl border-2 border-primary/20 bg-white p-7 shadow-2xl dark:bg-[#2a2520]"><div class="flex items-center justify-between border-b border-primary/15 pb-5"><div class="flex items-center gap-3"><span class="material-symbols-outlined rounded-xl bg-primary/10 p-3 text-primary !text-[28px]">lan</span><div><p class="font-bold">局域网探测</p><p class="text-xs text-[#80756b] dark:text-[#a0958b]">MoeQuick NetScan</p></div></div><span class="rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-semibold text-emerald-700 dark:text-emerald-300">扫描中</span></div><div class="mt-6 space-y-3"><div class="flex items-center justify-between rounded-xl bg-primary/5 px-4 py-3"><span class="flex items-center gap-3"><span class="size-2 rounded-full bg-emerald-500"></span><span class="text-sm font-medium">192.168.1.1</span></span><span class="text-xs text-[#80756b]">网关</span></div><div class="flex items-center justify-between rounded-xl bg-primary/5 px-4 py-3"><span class="flex items-center gap-3"><span class="size-2 rounded-full bg-emerald-500"></span><span class="text-sm font-medium">192.168.1.24</span></span><span class="text-xs text-[#80756b]">Windows 电脑</span></div><div class="flex items-center justify-between rounded-xl bg-primary/5 px-4 py-3"><span class="flex items-center gap-3"><span class="size-2 rounded-full bg-emerald-500"></span><span class="text-sm font-medium">192.168.1.38</span></span><span class="text-xs text-[#80756b]">打印机</span></div></div><div class="mt-6 flex items-center justify-between text-xs text-[#80756b] dark:text-[#a0958b]"><span>ARP 探测 · 256 个地址</span><span class="font-semibold text-primary">已发现 18 台</span></div><div class="mt-3 h-2 overflow-hidden rounded-full bg-primary/10"><div class="h-full w-[72%] rounded-full bg-primary"></div></div></div><div class="absolute -bottom-5 left-5 flex items-center gap-3 rounded-2xl border border-primary/20 bg-white/95 px-4 py-3 shadow-lg dark:bg-[#2a2520]/95"><span class="material-symbols-outlined text-primary">verified_user</span><div><p class="text-sm font-bold">本机执行</p><p class="text-xs text-[#80756b] dark:text-[#a0958b]">不上传扫描结果</p></div></div></div>
 </section>
-
-<div class="bg-primary/10 border border-primary/20 rounded-3xl p-7 space-y-3">
-<div class="flex items-center gap-3 text-primary"><span class="material-symbols-outlined">shield</span><h2 class="text-xl font-bold text-[#161413] dark:text-[#f8f7f6]">本机执行，边界清晰</h2></div>
-<p class="text-[#80756b] dark:text-[#a0958b] leading-relaxed">扫描在本机执行，不主动上传设备清单、IP/MAC 信息或诊断报告。程序不是端口漏洞扫描器，不会尝试登录设备、猜测密码、修改网络设备配置或上传扫描数据。</p>
-<p class="text-sm text-[#80756b] dark:text-[#a0958b] leading-relaxed">请仅扫描你拥有或获授权管理的网络，并遵守所在单位的网络安全规定。</p>
-</div>
-
-<div class="flex flex-col items-center gap-6 pt-4">
-<h2 class="text-2xl md:text-3xl font-bold text-center">开始使用萌快网维</h2>
-<p class="text-[#80756b] dark:text-[#a0958b] text-center">免安装 · Windows 7 SP1 及更新版本 · v1.4.0</p>
-<div class="w-full space-y-3">
-<a class="group flex items-center justify-between w-full px-8 py-4 bg-primary text-white rounded-full font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all duration-300" href="https://github.com/H-Mo/moequick-net-scan/releases" target="_blank" rel="noopener">
-<span class="flex items-center gap-3"><span class="material-symbols-outlined">download</span>下载最新版本</span>
-<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
-</a>
-</div>
-</div>
-</div>
-
-<div class="max-w-[600px] w-full mt-16 flex justify-center">
-<a class="group flex items-center justify-center w-full px-8 py-4 bg-white dark:bg-[#2a2520] border-2 border-primary/20 hover:border-primary text-[#161413] dark:text-[#f8f7f6] rounded-full font-bold transition-all duration-300" href="/">
-<span class="material-symbols-outlined">arrow_back</span>
-                            <span class="ml-2">返回主页</span>
-</a>
-</div>
-</main>
-<footer class="w-full py-10 flex flex-col items-center justify-center gap-4 text-[#80756b] dark:text-[#a0958b]">
-<div class="flex items-center gap-2 opacity-50">
-<span class="h-[1px] w-8 bg-current"></span>
-<p class="text-sm font-medium tracking-widest uppercase">div.moe</p>
-<span class="h-[1px] w-8 bg-current"></span>
-</div>
-<p class="text-xs">© 2026 • All rights reserved.</p>
-</footer>
-</div>
-</div>
+<section class="border-y border-primary/10 bg-white/45 dark:bg-[#241f1b]/45"><div class="mx-auto grid max-w-[1120px] gap-px px-6 py-5 sm:grid-cols-3 md:px-10"><div class="flex items-center gap-3 px-2 py-3 sm:border-r sm:border-primary/15"><span class="material-symbols-outlined text-primary">radar</span><div><p class="text-sm font-bold">ARP / ICMP Ping</p><p class="text-xs text-[#80756b] dark:text-[#a0958b]">按网络场景选择</p></div></div><div class="flex items-center gap-3 px-2 py-3 sm:border-r sm:border-primary/15"><span class="material-symbols-outlined text-primary">devices</span><div><p class="text-sm font-bold">设备识别线索</p><p class="text-xs text-[#80756b] dark:text-[#a0958b]">IP、名称、MAC 与端口</p></div></div><div class="flex items-center gap-3 px-2 py-3"><span class="material-symbols-outlined text-primary">description</span><div><p class="text-sm font-bold">诊断报告</p><p class="text-xs text-[#80756b] dark:text-[#a0958b]">扫描结果可留档</p></div></div></div></section>
+<section class="mx-auto max-w-[1120px] space-y-12 px-6 py-20 md:px-10 md:py-28"><div class="max-w-2xl space-y-4"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Discover & Diagnose</p><h2 class="text-3xl font-bold tracking-tight md:text-4xl">从发现设备，到定位问题</h2><p class="leading-relaxed text-[#80756b] dark:text-[#a0958b]">把现场排查需要的几步操作放在一个窗口中，结果是辅助线索，判断权始终留给网络管理员。</p></div><div class="grid gap-5 md:grid-cols-2"><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><span class="material-symbols-outlined text-primary !text-[32px]">wifi_tethering</span><h3 class="mt-5 text-xl font-bold">扫描局域网设备</h3><p class="mt-3 leading-relaxed text-[#80756b] dark:text-[#a0958b]">选择网卡和网段，使用 ARP 或 ICMP Ping 探测在线设备；扫描过程可暂停、继续或终止。</p></article><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><span class="material-symbols-outlined text-primary !text-[32px]">manage_search</span><h3 class="mt-5 text-xl font-bold">查看识别线索</h3><p class="mt-3 leading-relaxed text-[#80756b] dark:text-[#a0958b]">查看 IP、设备名称、MAC、厂商前缀、开放端口、类别和测速结果；识别结果保留依据与可信度。</p></article><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><span class="material-symbols-outlined text-primary !text-[32px]">speed</span><h3 class="mt-5 text-xl font-bold">继续排查</h3><p class="mt-3 leading-relaxed text-[#80756b] dark:text-[#a0958b]">复制设备信息、进行深度测速、打开 Web 管理页面或尝试远程桌面，减少工具之间的来回切换。</p></article><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><span class="material-symbols-outlined text-primary !text-[32px]">summarize</span><h3 class="mt-5 text-xl font-bold">导出诊断报告</h3><p class="mt-3 leading-relaxed text-[#80756b] dark:text-[#a0958b]">报告优先保存到桌面，无法写入时回退到程序目录，方便现场留档和后续沟通。</p></article></div></section>
+<section class="mx-auto max-w-[1120px] grid gap-5 px-6 pb-20 md:grid-cols-2 md:px-10 md:pb-28"><div class="rounded-3xl border border-primary/20 bg-primary/10 p-8"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">memory</span><h2 class="text-xl font-bold">本机信息</h2></div><p class="mt-4 text-2xl font-bold">系统、网络、硬件和运行环境</p><p class="mt-3 leading-relaxed text-[#80756b] dark:text-[#a0958b]">v1.4.0 新增本机信息页，内容按需后台加载，各子页独立缓存与刷新；数据项支持右键复制。</p></div><div class="rounded-3xl border border-primary/15 bg-white p-8 dark:bg-[#2a2520]"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-primary">security</span><h2 class="text-xl font-bold">本机执行，边界清晰</h2></div><p class="mt-4 text-2xl font-bold">不上传扫描结果</p><p class="mt-3 leading-relaxed text-[#80756b] dark:text-[#a0958b]">程序不是端口漏洞扫描器，不会尝试登录设备、猜测密码、修改网络设备配置或上传设备清单、IP/MAC 信息与诊断报告。</p></div></section>
+<section class="mx-auto w-full max-w-[1120px] space-y-5 px-6 pb-20 md:px-10 md:pb-28" aria-labelledby="recent-changes-title"><div class="flex flex-wrap items-end justify-between gap-4"><div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Changelog</p><h2 id="recent-changes-title" class="mt-2 text-3xl font-bold tracking-tight">最近更新</h2></div><a class="inline-flex items-center gap-1 text-sm font-bold text-primary hover:underline" href="/products/moequick-net-scan-changelog.html">查看完整记录<span class="material-symbols-outlined !text-[18px]">arrow_forward</span></a></div><div class="space-y-4"><article class="rounded-2xl border border-primary/20 bg-white p-7 dark:bg-[#2a2520]"><div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><h3 class="text-xl font-bold">v1.4.0</h3><time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-28">2026-11-28</time></div><ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]"><li>新增“本机信息”页，提供系统、网络、硬件和运行环境四个子页。</li><li>首次进入仅读取系统信息；其他子页按需后台加载，各自使用独立缓存和刷新。</li><li>硬件页显示内存 DDR 代际、容量、频率、插槽位置及模块数量；固件未提供时显示未知，不猜测代际。</li><li>本机信息数据项支持右键复制。</li></ul></article><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><h3 class="text-xl font-bold">v1.3.0</h3><time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-27">2026-11-27</time></div><ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]"><li>收紧局域网扫描目标区域并增高结果列表，减少无效留白。</li><li>将设置页扫描参数整理为两排，并增加端口规则区域可用高度。</li><li>连通性自测默认网址改为阿里云 <code class="rounded bg-primary/10 px-1.5 py-0.5">www.aliyun.com</code>；旧默认目标自动迁移，自定义目标保留。</li></ul></article><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><h3 class="text-xl font-bold">v1.2.0</h3><time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-25">2026-11-25</time></div><ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]"><li>程序启动后在后台静默检查更新；新版本只在“设置 &gt; 关于”区域提示，不弹窗打断操作。</li><li>扫描结果和诊断报告新增设备名称，尽力通过反向 DNS 和 NetBIOS 获取；无名称记录或请求被阻止时显示“—”，不影响设备存活判断。</li><li>增加手动“检测更新”和“前往下载”按钮，并显示发布日期与更新内容；请求失败按“当前没有可用更新”处理。</li><li>“关于”区域增加官方网站和 GitHub 仓库按钮。</li></ul></article><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><h3 class="text-xl font-bold">v1.1.0</h3><time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-22">2026-11-22</time></div><ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]"><li>新增 ARP / ICMP Ping 两种可选探测方式，并记住上次选择；Ping 模式支持配置超时与尝试次数。</li><li>优化扫描页布局，进度条与报告操作按钮分行显示，避免控件遮挡。</li><li>结果列表和报告增加设备识别可信度与识别依据，减少把端口线索误当成设备身份的情况。</li><li>扩展设备类别框架，并为 SSDP/mDNS 协议发现预留接口；当前版本尚未主动识别 iPhone、电视和空调。</li><li>修正通用局域网产品文案，更新操作说明和扫描限制。</li></ul></article><article class="rounded-2xl border border-primary/15 bg-white p-7 dark:bg-[#2a2520]"><div class="flex flex-wrap items-baseline gap-x-3 gap-y-1"><h3 class="text-xl font-bold">v1.0.0</h3><time class="text-sm text-[#80756b] dark:text-[#a0958b]" datetime="2026-11-21">2026-11-21</time></div><ul class="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-[#5f5750] dark:text-[#c2b8ae]"><li>首个正式版本，提供 Windows 局域网 ARP 设备发现、端口探测和基础设备类别判断。</li><li>提供扫描控制、结果排序与复制、诊断报告导出、网络连通性自检和便捷系统工具。</li><li>支持 <code class="rounded bg-primary/10 px-1.5 py-0.5">MQNetScan.ini</code> 配置，目标为 .NET Framework 4.0 / Windows 7 SP1 及更新版本。</li></ul></article></div></section>
+<section class="mx-auto w-full max-w-[1120px] px-6 pb-20 md:px-10 md:pb-28"><div class="rounded-3xl border border-primary/20 bg-primary/5 px-7 py-10 text-center md:px-12"><p class="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Windows network tool</p><h2 class="mt-3 text-3xl font-bold">从一次扫描开始</h2><p class="mx-auto mt-4 max-w-xl leading-relaxed text-[#80756b] dark:text-[#a0958b]">下载 v1.4.0，选择你拥有或获授权管理的网络进行排查。</p><div class="mt-7 flex flex-col justify-center gap-3 sm:flex-row"><a class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 font-bold text-white" href="https://github.com/H-Mo/moequick-net-scan/releases/download/v1.4.0/MQNetScan-v1.4.0.zip" target="_blank" rel="noopener"><span class="material-symbols-outlined">download</span>下载最新版本</a><a class="inline-flex items-center justify-center gap-2 rounded-full border border-primary/25 bg-white px-6 py-3 font-bold hover:border-primary dark:bg-[#2a2520]" href="https://github.com/H-Mo/moequick-net-scan" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub 仓库</a></div></div></section>
+<div class="mx-auto flex w-full max-w-[600px] justify-center px-6 pb-16"><a class="group flex w-full items-center justify-center gap-2 rounded-full border-2 border-primary/20 bg-white px-8 py-4 font-bold hover:border-primary dark:bg-[#2a2520]" href="/"><span class="material-symbols-outlined transition-transform group-hover:-translate-x-1">arrow_back</span>返回主页</a></div>
+</main><footer class="flex flex-col items-center gap-4 py-10 text-[#80756b] dark:text-[#a0958b]"><div class="flex items-center gap-2 opacity-50"><span class="h-px w-8 bg-current"></span><p class="text-sm uppercase tracking-widest">div.moe</p><span class="h-px w-8 bg-current"></span></div><p class="text-xs">© 2026 • All rights reserved.</p></footer></div></div>
 </body></html>
